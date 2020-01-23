@@ -2,3 +2,19 @@
 For an upcoming event in KLETECH there is a need for the robot which can play musical instruments to entertain audience
  :
 ** Introduction:
+** Existing Solutions for Drum Playing Robots :
+1. This is a two micro-servo Arduino drum robot playing the Wipeout drum solo.
+ [[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be][Arduino Servo Robotic Drummer - Does Wipeout]]
+
+2. This is made using two servos an arduino uno and ableton live with max.
+ [[https://www.youtube.com/watch?v=g_7nNvIQnks&feature=youtu.be][Servo drummer]]
+
+3. This is made using Arduino Uno and car door lock actuator Motor.[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be][Arduino-Controlled Robotic Drum]]
+
+
+4. 
+
+
+
+
+
