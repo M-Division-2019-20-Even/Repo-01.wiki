@@ -1,4 +1,3 @@
-*  PROBLEM DEFINITION
 ** Need Statement : Musical Bot
 For an upcoming event in KLETECH there is a need for the robot which can play musical instruments to entertain audience
 
