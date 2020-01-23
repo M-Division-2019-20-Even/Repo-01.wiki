@@ -1,0 +1,51 @@
+*  PROBLEM DEFINITION
+** Need Statement : Musical Bot
+For an upcoming event in KLETECH there is a need for the robot which can play musical instruments to entertain audience
+
+
+*** 1.1 Question and answer
+
+|Sl No.|Questions                  |Answer                             |Objective/function/constraint|
+|1|Why do we need a bot to play the instrument| To automate the process of playing|objective|
+|2|How many genres of music will the bot play|Not more than two genres|constraint|
+|3|Should the bot be fixed or portable|It has to be portable|objective|
+|4|How loud should be the sound|The sound has to be of mediocre intensity|objective|
+|5|What shall be the time taken to complete the bot|The time taken is three months|constraint|
+|6|What is the budget required|The estimated budget required is around 4000 |constraint|
+|7|What should  the musical bot do|The bot has to play a drum|function|
+|8|Should the user control the speed of playing of drum|Yes, the  user should control the speed of drums|function|
+|9|Should the user be provided option to select the genres|Yes, the user should select the required genre to be played|function|
+|10|How should thee bot stop playing drum|By the choice of the user|function|
+
+*** 1.2 Basic Obseravtion and requirements:
+|Observation from survey| Requirements|
+|Automation|Musical Bot has to be automated|
+|Type of Musical instrument to  be played|A drum|
+|Portability of the bot| The bot has to be portable|
+|Cost| The estimated budget is INR 4000|
+|Number of Music genres Played| It should play two music genres|
+
+*** 1.3 Identifying Client's objectives:
+|Sl No.|Objectives|
+|1.|Musical bot has to be automated|
+|2.|Musical bot has to play drum at mediocre intensity of sound|
+|3.|Musical bot has to be portable|
+
+/Problem Definition Version 1.1/ : Design a Musical Bot which plays a drum. It should be automated. It must play two music genres. It needs to be portable.
+
+*** 1.4 Identifying Client's constraints:
+|Sl No.|Constraints|
+|1.|Musical bot will play not  more than two genres of music on the drum|
+|2.|Musical bot has to be designed and built  within an estimated budget of 4000|
+|3.|Musical bot should be designed and built within three months|
+
+/Problem Definition Version 1.2/ : Design a Musical Bot which plays a drum. It should be automated. It must play two music genres. It needs to be portable. It should be designed and built within three months at an estimated budget of INR 4000. 
+
+*** 1.5 Identifying Client's Functions:
+|Sl No.|Functions|
+|1.|Musical bot should play a drum|
+|2.|The client has to control the speed of beating of drum|
+|3.|The client has to select the genre to be played by the bot|
+|4.|The musical bot should stop beating the drum by the choice of the client|
+
+/Problem Definition Version 1.3/ : Design a Musical Bot which plays a drum. It should be automated. It must play two music genres. It needs to be portable. It should be designed and built within three months at an estimated budget of INR 4000. User should be able to change the genres and their speed of playing. The bot shall stop beating the drum by the choice of  user.
