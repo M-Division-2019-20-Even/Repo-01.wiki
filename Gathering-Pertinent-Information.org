@@ -2,8 +2,12 @@
 For an upcoming event in KLETECH there is a need for the robot which can play musical instruments to entertain audience
  :
 ** Introduction:
+A musical bot is a device that automatically creates music with the use of mechanical parts such as motors,solenoids and gears. Innovators in academic, entertainment and art circles have been designing musical robots for decades using algorithms and design schemes that are useful to the computer music society.
+
+                           In order to design and build a musical bot, one must obtain the skills from the interdisciplinary engineering branches, such as knowledge of electrical engineering, computer science, mechanical engineering, etc., From programming micro controllers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel,portability of the devices being designed to create stupendous music.
+[[https://cdn.instructables.com/FVQ/6P0Y/H5TUAQTU/FVQ6P0YH5TUAQTU.LARGE.jpg]]
 ** Existing Solutions for Drum Playing Robots :
-1. This is a two micro-servo Arduino drum robot playing the Wipeout drum solo.
+1. This is a two micro-servo Arduino drum robot playing the Wipe out drum solo.
  [[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be][Arduino Servo Robotic Drummer - Does Wipeout]]
 
 2. This is made using two servos an arduino uno and ableton live with max.
@@ -11,8 +15,88 @@ For an upcoming event in KLETECH there is a need for the robot which can play mu
 
 3. This is made using Arduino Uno and car door lock actuator Motor.[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be][Arduino-Controlled Robotic Drum]]
 
+4. Mortimer, the drumming robot who is transforming the way humans and robots interact by The Royal Institution.[[https://www.youtube.com/watch?v=Iuw_cICuczc][MORTIMER: The drumming robot!]]
 
-4. 
+
+
+|Sl No.| Components used: Electrical|Components Used : Mechanical| Principle Involved| Links|
+|1.|Arduino Uno as Microcontroller|two micro-servo motors|Arduino is an open source microcontroller which can be programmed|[[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be]]
+|2.|Arduino Uno and Ableton live|Two servo motors|Ableton Live is a digital audio workstation for macOS and Windows. A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|[[https://www.youtube.com/watch?v=g_7nNvIQnks&feature=youtu.be]]
+|3.|Arduino Uno|Car door lock actuator motor|electrical machine which converts electrical energy into mechanical energy Chassis|[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be]]
+|4.|Arduino Uno|Stepper Motor with Stepper motor driver ULN2003|Stepper Motor : Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor. Stepper Motor Driver : to drive high current loads using digital logic circuits like arduino|[[https://www.youtube.com/watch?v=Iuw_cICuczc]]
+
+** Sub components of the Musical Bot:
+
+1. Drum beating System
+2. Microcontroller (Arduino)
+3. Motor Sytem (Servo)
+4. Amplification and recording system
+5. User Control System 
+a). Connectivity to client controlling device( Phone via Wifi/Bluetooth)
+
+b). Connectivity to developer controlling device(Arduino IDE)
+
+** Some of the Materials required for building the above listed sub components:
+1.Drum
+
+2.Drum stick
+
+3.Arduino Microcontroller
+
+4.Arduino motor shield
+
+5.18 AWG speaker wire
+
+6.7 port speaker wire
+
+7.power strip
+
+8.Drum brackets
+
+9.cymbal brackets
+
+10.cymbal brackets circle spacer
+
+11.kick drum brackets
+
+** Some of the websites providing the DIY project informations:
+
+*** > How to Make a Robotic Drum Using Arduino :
+
+reference : [[https://makezine.com/projects/make-robotic-drum-using-arduino-uno/]]
+
+This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts. For our demonstration, we used a snare drum that we had on hand, but any drum is suitable; if you do not have drums handy, plastic buckets make excellent substitutes.
+
+[[https://i2.wp.com/makezine.com/wp-content/uploads/2015/06/Intro_1_PonytrapDrumRobot.jpg]]
+
+*** > Arduino-Controlled Robotic Drum : 
+
+The reason to build a robotic drum is because it is plain super-awesome. It keeps a beat like clockwork. You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do.
+The current plan is to program it with different drum beats.
+
+          Linear actuators are used(car door lock motors to be exact), and Arduinos with motor controller shields simply for ease of use and duplication.There are other more elegant ways to interface with the motors, but this is by far the easiest.
+
+reference : [[https://www.instructables.com/id/Arduino-Controlled-Robotic-Drum/]]
+[[https://cdn.instructables.com/F88/8YB5/H5E9Q6S2/F888YB5H5E9Q6S2.LARGE.jpg]]
+[[https://cdn.instructables.com/F1B/AG0E/H5JVX15Z/F1BAG0EH5JVX15Z.LARGE.jpg]]
+
+** Products available in the market:
+*** Local Market : 
+Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+*** Online Market : 
+
+[[https://images-na.ssl-images-amazon.com/images/I/51IoYeud6bL._SL1200_.jpg]]
+
+
+Toy Robot with Drum (RED)YILE TOYS Toy Robot Robots with Educational Fun Games Creating Impressive Actions Singing Dancing Drum Play Lighting Entertainment for Kids Attractive Lovable Design Birthday
+
+[[https://www.amazon.in/Educational-Creating-Impressive-Entertainment-Attractive/dp/B07GMBWS9V]]
+
+
+
+
+
+
 
 
 
