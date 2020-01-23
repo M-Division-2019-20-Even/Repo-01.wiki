@@ -7,15 +7,21 @@ A musical bot is a device that automatically creates music with the use of mecha
                            In order to design and build a musical bot, one must obtain the skills from the interdisciplinary engineering branches, such as knowledge of electrical engineering, computer science, mechanical engineering, etc., From programming micro controllers, to programming real-time system code, to using motors, gears and solenoids in conjunction with sensor technology while still having an artistic mind about the look, feel,portability of the devices being designed to create stupendous music.
 [[https://cdn.instructables.com/FVQ/6P0Y/H5TUAQTU/FVQ6P0YH5TUAQTU.LARGE.jpg]]
 ** Existing Solutions for Drum Playing Robots :
-1. This is a two micro-servo Arduino drum robot playing the Wipe out drum solo.
- [[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be][Arduino Servo Robotic Drummer - Does Wipeout]]
+1.This is a two micro-servo Arduino drum robot playing the Wipe out drum solo.
 
-2. This is made using two servos an arduino uno and ableton live with max.
- [[https://www.youtube.com/watch?v=g_7nNvIQnks&feature=youtu.be][Servo drummer]]
+        [[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be][Arduino Servo Robotic Drummer - Does Wipeout]]
 
-3. This is made using Arduino Uno and car door lock actuator Motor.[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be][Arduino-Controlled Robotic Drum]]
+2.This is made using two servos an arduino uno and ableton live with max.
 
-4. Mortimer, the drumming robot who is transforming the way humans and robots interact by The Royal Institution.[[https://www.youtube.com/watch?v=Iuw_cICuczc][MORTIMER: The drumming robot!]]
+      [[https://www.youtube.com/watch?v=g_7nNvIQnks&feature=youtu.be][Servo drummer]]
+
+3.This is made using Arduino Uno and car door lock actuator Motor.
+
+     [[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be][Arduino-Controlled Robotic Drum]]
+
+4.Mortimer, the drumming robot who is transforming the way humans and robots interact by The Royal Institution.
+
+     [[https://www.youtube.com/watch?v=Iuw_cICuczc][MORTIMER: The drumming robot!]]
 
 
 
