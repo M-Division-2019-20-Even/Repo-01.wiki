@@ -25,17 +25,21 @@ A musical bot is a device that automatically creates music with the use of mecha
 
 
 
-|Sl No.| Components used: Electrical|Components Used : Mechanical| Principle Involved| Links|
-|1.|Arduino Uno as Microcontroller|two micro-servo motors|Arduino is an open source microcontroller which can be programmed|[[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be]]
-|2.|Arduino Uno and Ableton live|Two servo motors|Ableton Live is a digital audio workstation for macOS and Windows. A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|[[https://www.youtube.com/watch?v=g_7nNvIQnks&feature=youtu.be]]
-|3.|Arduino Uno|Car door lock actuator motor|electrical machine which converts electrical energy into mechanical energy Chassis|[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be]]
-|4.|Arduino Uno|Stepper Motor with Stepper motor driver ULN2003|Stepper Motor : Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor. Stepper Motor Driver : to drive high current loads using digital logic circuits like arduino|[[https://www.youtube.com/watch?v=Iuw_cICuczc]]
+|Sl No.| Components used| Principle Involved| Links|
+|1.|Arduino Uno as Microcontroller|Arduino is an open source microcontroller which can be programmed|[[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be]]
+|2.|Ableton live|Ableton Live is a digital audio workstation for macOS and Windows.|[[https://www.youtube.com/watch?v=derm_641ILo]]
+|3.|Servo Motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|[[https://www.youtube.com/watch?v=ditS0a28Sko]]
 
+|4.|Car door lock actuator motor|electrical machine which converts electrical energy into mechanical energy Chassis|[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be]]
+|5.|Stepper motor driver ULN2003|A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor|
+|6.|Stepper Motor |Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor. [[https://www.youtube.com/watch?v=Iuw_cICuczc]]
+|7.|Bread Board|A breadboard is a construction base for prototyping of electronics.|
+|8.|Bluetooth Module|It is a device which controls the microcontroller wirelessly on a bluetooth network|
 ** Sub components of the Musical Bot:
 
 1. Drum beating System
-2. Microcontroller (Arduino)
-3. Motor Sytem (Servo)
+2. Microcontroller 
+3. Motor System
 4. Amplification and recording system
 5. User Control System 
 a). Connectivity to client controlling device( Phone via Wifi/Bluetooth)
@@ -43,27 +47,9 @@ a). Connectivity to client controlling device( Phone via Wifi/Bluetooth)
 b). Connectivity to developer controlling device(Arduino IDE)
 
 ** Some of the Materials required for building the above listed sub components:
-1.Drum
+1. Microcontroller : A microcontroller is a compact integrated circuit designed to govern a specific operation in an embedded system. A typical microcontroller includes a processor, memory and input/output (I/O) peripherals on a single chip
+2.  Servo Motor : 
 
-2.Drum stick
-
-3.Arduino Microcontroller
-
-4.Arduino motor shield
-
-5.18 AWG speaker wire
-
-6.7 port speaker wire
-
-7.power strip
-
-8.Drum brackets
-
-9.cymbal brackets
-
-10.cymbal brackets circle spacer
-
-11.kick drum brackets
 
 ** Some of the websites providing the DIY project informations:
 
