@@ -13,3 +13,9 @@
 [[https://user-images.githubusercontent.com/59868826/73463227-ebea8680-43a2-11ea-804d-4115f33c7608.png]]
 
 
+** Sub Systems identified from the Function Tree :
+
+1. Drum Playing System
+2. Process Indication System
+3. Control System
+
