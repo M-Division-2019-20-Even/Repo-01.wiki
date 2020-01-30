@@ -1,0 +1,11 @@
+** List of the Main Functions of the System:
+1. Beating the Drum
+2. Holding  the Drum sticks
+3. The bots ability to play two genres of music.
+4. Continue to play till the user stops it
+5. Wireless control to change to one of the other genres
+6. The bot can change the speed of playing.
+7. Display the current genre being played.
+8. Display the tempo.
+
+
