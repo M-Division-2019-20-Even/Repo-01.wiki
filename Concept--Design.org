@@ -24,7 +24,5 @@
 3. Control System
 
 ** Morphological Chart:
-[[https://user-images.githubusercontent.com/59868826/73469307-2b69a080-43ac-11ea-92e9-879f0f218637.png]]
-     [[https://user-images.githubusercontent.com/59868826/73469377-4805d880-43ac-11ea-9ad0-16860d11ab01.png]]
 
 
