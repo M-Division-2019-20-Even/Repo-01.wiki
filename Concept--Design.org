@@ -4,7 +4,7 @@
 3. The bots ability to play two genres of music.
 4. Continue to play till the user stops it
 5. Wireless control to change genres
-6. The bot can change the speed of playing.
+6. The bot can change the tempo.
 7. Display the current genre being played.
 8. Display the tempo.
 
@@ -12,10 +12,16 @@
 
 [[https://user-images.githubusercontent.com/59868826/73463227-ebea8680-43a2-11ea-804d-4115f33c7608.png]]
 
+** Function Clustering:
+
+[[https://user-images.githubusercontent.com/59868826/73464193-85666800-43a4-11ea-8341-5e01fd83f49b.png]]
+
 
 ** Sub Systems identified from the Function Tree :
 
 1. Drum Playing System
-2. Process Indication System
+2. Indication System
 3. Control System
+
+
 
