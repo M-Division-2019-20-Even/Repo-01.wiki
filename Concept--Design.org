@@ -8,5 +8,8 @@
 7. Display the current genre being played.
 8. Display the tempo.
 
+**Function Tree :
+
+[[https://user-images.githubusercontent.com/59868826/73463227-ebea8680-43a2-11ea-804d-4115f33c7608.png]]
 
 
