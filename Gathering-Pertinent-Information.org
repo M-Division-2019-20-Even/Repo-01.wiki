@@ -36,7 +36,7 @@ Music is an art form and cultural activity whose medium is sound organized in ti
 |6.|Stepper Motor |Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor. [[https://www.youtube.com/watch?v=Iuw_cICuczc]]
 |7.|Bread Board|A breadboard is a construction base for prototyping of electronics.|
 |8.|Bluetooth Module|It is a device which controls the microcontroller wirelessly on a bluetooth network|
-** Sub components of the Musical Bot:
+** Sub components of the Musical Bot identified from our research:
 
 1. Drum beating System
 2. Microcontroller 
