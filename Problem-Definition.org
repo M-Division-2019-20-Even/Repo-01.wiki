@@ -8,13 +8,15 @@ For an upcoming event in KLETECH there is a need for the robot which can play mu
 |1|Why do we need a bot to play the instrument| To automate the process of playing|objective|
 |2|How many genres of music will the bot play|Not more than two genres|constraint|
 |3|Should the bot be fixed or portable|It has to be portable|objective|
-|4|How loud should be the sound|The sound has to be of mediocre intensity|objective|
+|4|Should the bot be user friendly?|The bot  has to be user friendly|objective|
 |5|What shall be the time taken to complete the bot|The time taken is three months|constraint|
 |6|What is the budget required|The estimated budget required is around 4000 |constraint|
 |7|What should  the musical bot do|The bot has to play a drum|function|
 |8|Should the user control the speed of playing of drum|Yes, the  user should control the speed of drums|function|
 |9|Should the user be provided option to select the genres|Yes, the user should select the required genre to be played|function|
-|10|How should thee bot stop playing drum|By the choice of the user|function|
+|10|How should the bot stop playing drum|By the choice of the user|function|
+|11.|Should the bot switch swiftly between the tunes?|Yes, the bot has to switch between the tunes in a minimum gap of time|objective|
+|12.|Should the bot be clustered with many components or use minimum required components| The bot should make use of minimum components catering to all the functions and objectives.|objective|
 
 *** 1.2 Basic Obseravtion and requirements:
 |Observation from survey| Requirements|
@@ -27,8 +29,10 @@ For an upcoming event in KLETECH there is a need for the robot which can play mu
 *** 1.3 Identifying Client's objectives:
 |Sl No.|Objectives|
 |1.|Musical bot has to be automated|
-|2.|Musical bot has to play drum at mediocre intensity of sound|
+|2.|Musical bot has to be user friendly|
 |3.|Musical bot has to be portable|
+|4.|Musical bot should be able to switch between the tunes in minimum possible time|
+|5.|Musical bot should use minimum required materials and not look too crowded.|
 
 /Problem Definition Version 1.1/ : Design a Musical Bot which plays a drum. It should be automated. It must play two music genres. It needs to be portable.
 
