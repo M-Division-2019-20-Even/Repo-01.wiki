@@ -28,9 +28,14 @@
 
 
 ** Concept Design 1 : 
-[[]]
-
+[[https://user-images.githubusercontent.com/59868826/73663360-6ed15100-46c3-11ea-8d53-48b912bd5c2a.jpg]]
+In the design 1, the mallets are used to play the drums. The mallet movements are controlled by stepper motor with a stepper motor driver. A spring mechanism is used for the back and forth movement of the mallets. A micro controller is used to control the bot. The tunes played are indicated by LED lights present on the casing. A slider is internally connected to the micro controller to vary the tempo of play. A photoelectric sensor is used to stop the play. A palm detector is used to change the genre.
 
 ** Concept Design 2 : 
 [[https://user-images.githubusercontent.com/59868826/73662911-a390d880-46c2-11ea-81b7-3cac9e4bb484.jpg]]
+In the design 2, the drumsticks are used to play the drums. The drumsticks are controlled by DC motor connected to two 2 way relay modules which are in turn connected to the micro controller. The blue tooth module is connected to the micro controller to receive the signals. The indication and control system is on an external device (Ex: App on a smartphone). The app displays the two music genres and also the start and stop buttons. The user can select any one of them and play the desired  tune. There is a also a slider in the app to select the desired tempo of play. Finally, the blue tooth sender of the phone connects with the blue tooth receiver module of the bot and hence controls the bot.
+
+** Concept Design 3 :
+** Concept Design 4 :
+
 
