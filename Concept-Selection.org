@@ -1,0 +1,68 @@
+** Prioritized Objectives
+1. Playing pleasant music
+1. Ability to switch tunes
+1. Entertaining
+1. User-friendly
+1. Safety
+
+** Weights assigned to prioritized objectives
+|Objectives|Weightage|
+|--------------|-------------|
+|Playing pleasant music|8|
+|Ability to switch tunes|6|
+|Entertaining|5|
+|User-friendly|4|
+|Safety|2|
+
+** PUGH Chart
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|--------------|-------------|-----------------|-----------------|-----------------|-----------------|
+|Playing pleasant music|8|Datum|+|--|-|
+|Ability to switch tunes|6|Datum|--|--|++|
+|Entertaining|5|Datum|+|++|-|
+|User-friendly|4|Datum|-|++|+|
+|Safety|2|Datum|-|+|--|
+|+Score|0|0|13|20|16|
+|-Score|0|0|18|28|17|
+|Total|0|0|-5|-8|-1|
+
+**  The Best Concept selected is: Design Idea 2
+
+* Justifications:
+
+
+|Design Idea 1|Objective|Score given|Justification|
+|-----------------|-------------|---------------|-----------------|
+||Playing pleasant music|-8|As the speed of magnet is high it may produce high pitch tunes which will not be pleasant|
+||Ability to switch tunes**|+12|Changing direction of current in solenoid is very quick and easy|
+||Entertaining|-5|High pitch sounds will not be entertaining|
+||User-friendly|+4|Operating speed of bot is higher compared to that of one in design 1 |
+||Safety|-4|Static currents may form on surface of the drum which is not safe| 
+
+|Design Idea 2|Objective|Score given|Justification|
+|-----------------|-------------|---------------|-----------------|
+||Playing pleasant music|-8|As the speed of magnet is high it may produce high pitch tunes which will not be pleasant|
+||Ability to switch tunes**|+12|Changing direction of current in solenoid is very quick and easy|
+||Entertaining|-5|High pitch sounds will not be entertaining|
+||User-friendly|+4|Operating speed of bot is higher compared to that of one in design 1 |
+||Safety|-4|Static currents may form on surface of the drum which is not safe| 
+
+|Design Idea 3|Objective|Score given|Justification|
+|-----------------|-------------|---------------|-----------------|
+||Playing pleasant music|-8|As the speed of magnet is high it may produce high pitch tunes which will not be pleasant|
+||Ability to switch tunes**|+12|Changing direction of current in solenoid is very quick and easy|
+||Entertaining|-5|High pitch sounds will not be entertaining|
+||User-friendly|+4|Operating speed of bot is higher compared to that of one in design 1 |
+||Safety|-4|Static currents may form on surface of the drum which is not safe| 
+
+|Design Idea 4|Objective|Score given|Justification|
+|-----------------|-------------|---------------|-----------------|
+||Playing pleasant music|-8|As the speed of magnet is high it may produce high pitch tunes which will not be pleasant|
+||Ability to switch tunes**|+12|Changing direction of current in solenoid is very quick and easy|
+||Entertaining|-5|High pitch sounds will not be entertaining|
+||User-friendly|+4|Operating speed of bot is higher compared to that of one in design 1 |
+||Safety|-4|Static currents may form on surface of the drum which is not safe| 
+
+** Selected Concept design is Design idea 2.
+
+
