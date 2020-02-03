@@ -33,7 +33,8 @@
 * Justifications:
 
 
-|Design Idea 1|Objective|Score given|Justification|
+*** Design Idea 1
+|Objective|Score given|Justification|
 |-----------------|-------------|---------------|-----------------|
 |Musical bot has to be automated|DATUM|A highly automated bot requires minimum human interference, hence is given a high priority|
 |Musical bot has to be user friendly|DATUM|A user friendly bot interacts in the best way with the client and thus is given a high priority|
@@ -42,7 +43,8 @@
 |Musical bot should use minimum required materials and not look too crowded.|DATUM|A too crowded bot with unnecessary components is not aesthetic and also increases some junk load on the motors, with cost.| 
 
 
-|Design Idea 2|Objective|Score given|Justification|
+*** Design Idea 2
+|Objective|Score given|Justification|
 |-----------------|-------------|---------------|-----------------|
 |Musical bot has to be automated|++|As it uses an external device for indication and control sub systems completely, it is most automated model|
 |Musical bot has to be user friendly|++|It is more user friendly as the user can just operate the entire bot on a phone |
@@ -51,7 +53,8 @@
 |Musical bot should use minimum required materials and not look too crowded.|++|As only the essential components are used, it makes the bot compact and does not look as crowded as datum| 
 
 
-|Design Idea 3|Objective|Score given|Justification|
+*** Design Idea 3
+|Objective|Score given|Justification|
 |-----------------|-------------|---------------|-----------------|
 |Musical bot has to be automated|-|As the user needs remote control and many other things to operate, the bot is not so automated as Datum|
 |Musical bot has to be user friendly|-|The bot uses separate devices to display and operate the systems, so not as user friendly as datum |
@@ -62,7 +65,8 @@
 
 
 
-|Design Idea 4|Objective|Score given|Justification|
+*** Design Idea 4
+|Objective|Score given|Justification|
 |-----------------|-------------|---------------|-----------------|
 |Musical bot has to be automated|-|As the user needs IR Sensor and potentiometer to operate, the bot is not that automated as Datum is|
 |Musical bot has to be user friendly|+|As all the user controls are on the bot, it is more user friendly compared to datum |
