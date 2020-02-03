@@ -75,5 +75,6 @@
 |Musical bot should use minimum required materials and not look too crowded.|--|Due to use of unessential excessive components, the bot looks too crowded than datum| 
 
 *** Selected Concept design is *Design idea 2*.
+[[https://user-images.githubusercontent.com/59868826/73662911-a390d880-46c2-11ea-81b7-3cac9e4bb484.jpg]]
 
 
