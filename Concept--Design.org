@@ -1,4 +1,5 @@
 ** Problem Definition :
+Design a Musical Bot which plays a drum. It should be automated. It must play two music genres.It must switch between the genres in minimum possible time. It needs to be portable, user friendly and not look too crowded. It should be designed and built within three months at an estimated budget of INR 4000. User should be able to change the genres and their speed of playing. The bot shall stop beating the drum by the choice of user.
 
 
 ** List of the Main Functions of the System:
