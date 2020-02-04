@@ -26,16 +26,18 @@ Music is an art form and cultural activity whose medium is sound organized in ti
 
 
 
-|Sl No.| Components used| Principle Involved| Links|
-|1.|Arduino Uno as Microcontroller|Arduino is an open source microcontroller which can be programmed|[[https://www.youtube.com/watch?v=13lp3OkpRu4&feature=youtu.be]]
-|2.|Ableton live|Ableton Live is a digital audio workstation for macOS and Windows.|[[https://www.youtube.com/watch?v=derm_641ILo]]
-|3.|Servo Motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|[[https://www.youtube.com/watch?v=ditS0a28Sko]]
+|Sl No.| Components used| Principle Involved|
+|1.|Arduino Uno as Microcontroller|Arduino is an open source microcontroller which can be programmed|
+|2.|Ableton live|Ableton Live is a digital audio workstation for macOS and Windows.|
+|3.|Servo Motor|A servo motor is a actuator that allows for precise control of angular or linear position, velocity and acceleration|
 
-|4.|Car door lock actuator motor|electrical machine which converts electrical energy into mechanical energy Chassis|[[https://www.youtube.com/watch?v=cHvxF7ze5EY&feature=youtu.be]]
+|4.|Car door lock actuator motor|electrical machine which converts electrical energy into mechanical energy Chassis|
 |5.|Stepper motor driver ULN2003|A stepper drive is the driver circuit that controls how the stepper motor operates. Stepper drives work by sending current through various phases in pulses to the stepper motor|
-|6.|Stepper Motor |Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor. [[https://www.youtube.com/watch?v=Iuw_cICuczc]]
+|6.|Stepper Motor |Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|
 |7.|Bread Board|A breadboard is a construction base for prototyping of electronics.|
 |8.|Bluetooth Module|It is a device which controls the microcontroller wirelessly on a bluetooth network|
+
+
 ** Sub components of the Musical Bot identified from our research:
 
 1. Drum beating System
@@ -48,8 +50,34 @@ a). Connectivity to client controlling device( Phone via Wifi/Bluetooth)
 b). Connectivity to developer controlling device(Arduino IDE)
 
 ** Some of the Materials required for building the above listed sub components:
-1. Microcontroller : A microcontroller is a compact integrated circuit designed to govern a specific operation in an embedded system. A typical microcontroller includes a processor, memory and input/output (I/O) peripherals on a single chip
-2.  Servo Motor : 
+*** 1.Arduino
+An Arduino is actually a microcontroller based kit which is used in communications and in controlling or operating many devices.It is based on the ATmega2560(datasheet) and contains everything to support the microcontroller. It can be used very easily by connecting it to a computer through USB cable.
+ 
+*** 2. DC Motor
+A DC motor is a rotary electrical machine which converts electrical energy into mechanical energy.
+
+*** 2.1. Working Principle Of DC Motor
+The principle of working of a DC motor is that whenever a current carrying conductor is placed in a magnetic field ,it experience a mechanical force.The direction of this force is given by Fleming's Left Hand Rule.
+[[https://www.maxonmotor.co.uk/medias/sys_master/root/8827820539934/explodedView.jpg]]
+
+*** 2.2. Construction of DC Motor
+
+A DC motor is constructed with various components like stator,rotor,yoke,brushes,poles,armature windings,commutator and field windings. A stator is the static part of the DC machine that houses the field windings and receives the supply while rotor is the rotating part of the DC machine that brings about the mechanical rotations.All the above mentioned parts put together make up the total construction of DC motor.
+
+*** 3.Breadboard
+A breadboard is a construction base for prototyping of electronics.A modern solderless breadboard socket consists of a perforated block of plastic with numerous tin plated phosphor bronze or nickel silver alloy spring clips under the perforations. The clips are often called tie points or contact points.
+[[https://cdn.instructables.com/FU0/11AZ/GYGF8IV4/FU011AZGYGF8IV4.LARGE.jpg?auto=webp]]
+
+
+*** 4.TIP120 transistors
+The TIP 120 is a NPN darlington transistor with a current gain of 1000 that is a good choice for interfacing many higher current or higher voltage loads to an Arduino or other microcontroller. It can be used to control DC motors,servo motors solenoids or strings of LEDs with minimal current draw from the microcontroller.
+[[https://www.el-component.com/images/bipolar-transistor/tip120-pinout.jpg]]
+
+*** 5.Drumsticks
+A drumstick is a type of percussion mallet used particularly for playing snare drum, drum kit and some other percussion instruments, and particularly for playing unpitched percussion.Specialized beaters used on some other percussion instruments, such as the metal beater or wand used with a triangle, and particularly beaters or mallets used with tuned percussion such as xylophone and timpani, are not normally referred to as drumsticks.
+[[https://images-na.ssl-images-amazon.com/images/I/51csSGxCa2L._AC_SL1005_.jpg]]
+
+
 
 
 ** Some of the websites providing the DIY project informations:
@@ -84,6 +112,7 @@ Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
 1. Toy Robot with Drum (RED)YILE TOYS Toy Robot Robots with Educational Fun Games Creating Impressive Actions Singing Dancing Drum Play Lighting Entertainment for Kids Attractive Lovable Design Birthday
 
 [[https://www.amazon.in/Educational-Creating-Impressive-Entertainment-Attractive/dp/B07GMBWS9V]]
+
 
 2. The machine to play drums mainly used for prayers in temples
 [[https://www.youtube.com/watch?v=LIyJ41T0A70&feature=youtu.be]]
