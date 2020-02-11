@@ -47,7 +47,7 @@ In the design 3, the brushes are used to play the drums. The brushes are control
 
 [[https://user-images.githubusercontent.com/59868826/73676660-c6c78200-46da-11ea-9dc4-a1414dc70a40.jpg]]
 
-In the design 4, the two drum rods are held and controlled by two *car door lock actuator motor*. The two motors are held together in partitions made by three wooden frames. The frames are held together by an external metal form. On the outer side of the metal form, Arduino micro controller is connected with the motors and plastered, while on the other side, a microphone, to change the genre via voice and a speaker to indicate the current genre being played are used. An IR Sensor is used to start and stop playing. A potentiometer is used to control the tempo of play.
+In the design 4, the two drum rods are held and controlled by two *car door lock actuator motor*. The two motors are held together in partitions made by three wooden frames. The frames are held together by an external metal form. On the outer side of the metal form, Arduino micro controller is connected with the motors and plastered, while on the other side, a microphone, to change the genre via voice and a speaker to indicate the current genre being played are used. An IR Sensor is used to start and stop playing.  A potentiometer is used to control the tempo of play.
 
 ** Concept Design 5 :
 [[https://user-images.githubusercontent.com/59868826/73723960-45123b80-4750-11ea-8444-c42f28c673c7.jpg]]
