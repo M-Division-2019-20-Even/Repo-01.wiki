@@ -1,1 +1,0 @@
-# Circuit diagram of the Drum playing sub-system:

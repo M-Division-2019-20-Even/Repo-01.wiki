@@ -1,0 +1,3 @@
+* Circuit diagram of the Drum playing sub-system:
+
+[[https://user-images.githubusercontent.com/59868826/79436048-04eff480-7fee-11ea-829b-bd728e7dd9de.png]]
