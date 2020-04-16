@@ -47,3 +47,8 @@ Casing:
 
 
 * 3-D Model of entire system:
+
+Drum playing Bot: 
+
+[[https://user-images.githubusercontent.com/59868826/79435443-4af88880-7fed-11ea-8430-778be0be456a.jpg]]
+
