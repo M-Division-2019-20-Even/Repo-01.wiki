@@ -1,0 +1,22 @@
+* Algorithm of drum playing system operation:
+
+Step 1: Receive Input for start stop
+Step 2: If start, go to step4
+Step 3: Else if stop, go to step1
+Step 4: Receive input for
+		a). Tune [tune 1 /tune 2] and store in tune variable
+		b). Tempo [low (0) /mid (1)/ high (2)] and store in tempo variable
+Step 5: Condition testing:
+		If (tune == 1 && tempo = 0)
+			Play tune 1 in low tempo
+		If (tune == 1 && tempo = 1)
+			Play tune 1 in mid tempo
+		If (tune == 1 && tempo = 2)
+			Play tune 1 in high tempo
+		If (tune == 2 && tempo = 0)
+			Play tune 1 in low tempo
+		If (tune ==2 && tempo =1)
+			Play tune 1 in mid tempo
+		If (tune == 2 && tempo = 2)
+			Play tune 1 in high tempo
+Step 6: Return to step 1
