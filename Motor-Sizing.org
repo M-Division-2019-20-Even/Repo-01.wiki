@@ -1,0 +1,4 @@
+* Motor Sizing :
+
+According to the requirements, the load on the motor is about 60 gm (due to drumstick). 
+Considering the speed of re-flexing back of drumsticks we have chosen 120 rpm DC geared motor.
