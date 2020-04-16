@@ -1,26 +1,34 @@
 * 3-D Models of parts :
+
+
 U-Clamp:
 [[https://user-images.githubusercontent.com/59868826/79434692-5c8d6080-7fec-11ea-8026-a62aa6abb6ed.jpg]]
+
 
 
 DC Motor:
 [[https://user-images.githubusercontent.com/59868826/79434695-5e572400-7fec-11ea-8b21-b0f630dcd359.jpg]]
 
 
+
 Drum:
 [[https://user-images.githubusercontent.com/59868826/79434698-5eefba80-7fec-11ea-91b5-a5e423447141.jpg]]
 
 
+
 Drum Stick:
-[[https://user-images.githubusercontent.com/59868826/79434700-5f885100-7fec-11ea-8623-a6d7f10498e9.jpg)
+[[https://user-images.githubusercontent.com/59868826/79434700-5f885100-7fec-11ea-8623-a6d7f10498e9.jpg]]
+
 
 
 Arduino:
 [[https://user-images.githubusercontent.com/59868826/79434701-6020e780-7fec-11ea-9b8f-fd2dd07d3d4c.jpg]]
 
 
+
 Casing:
 [[https://user-images.githubusercontent.com/59868826/79434703-60b97e00-7fec-11ea-819b-4db34f02ca8d.jpg]]
+
 
 
 
