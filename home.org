@@ -1,17 +1,21 @@
 * *HELLO, WELCOME TO THE MUSICAL BOT WIKI OF TEAM 1*
 
-[[https://previews.123rf.com/images/terd486/terd4861709/terd486170900028/87106277-cartoon-welcome-brown-wooden-board-isolated-vector-illustration.jpg]]
-
-Contents:
+** Contents:
 
 1. Gathering pertinent information
 2. Problem Definition
 3. Concept Design
 4. Concept Selection
 5. VI 3D Modeling
-6. Circuit Diagram
-7. Algorithm
-8. Bill of Materials
-9. Functional Specifications
-10. Interface Performance Specifications
-11. Code
+6. Motor Sizing
+7. Circuit Diagram
+8. Algorithm
+9. Bill of Materials
+10. Functional Specifications
+11. Interface Performance Specifications
+12. Code
+
+
+
+[[https://previews.123rf.com/images/terd486/terd4861709/terd486170900028/87106277-cartoon-welcome-brown-wooden-board-isolated-vector-illustration.jpg]]
+
