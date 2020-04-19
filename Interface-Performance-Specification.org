@@ -3,9 +3,12 @@
 ** Interface performance table:
 
 
-[[https://user-images.githubusercontent.com/59868826/79439571-9d887380-7ff2-11ea-8035-7a2bdea45a8c.jpeg]]
+[[https://user-images.githubusercontent.com/59868826/79684017-ce171a00-824b-11ea-8000-e797e90195e3.jpeg]]
+
+
 
 
 ** Interface performance specification table:
 
-[[https://user-images.githubusercontent.com/59868826/79684017-ce171a00-824b-11ea-8000-e797e90195e3.jpeg]]
+
+[[https://user-images.githubusercontent.com/59868826/79684099-74631f80-824c-11ea-8072-ce3e131214a0.jpeg]]
