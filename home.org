@@ -11,4 +11,7 @@ Contents:
 5. VI 3D Modeling
 6. Circuit Diagram
 7. Algorithm
-8. 
+8. Bill of Materials
+9. Functional Specifications
+10. Interface Performance Specifications
+11. Code
