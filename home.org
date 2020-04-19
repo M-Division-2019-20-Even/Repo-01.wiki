@@ -4,5 +4,6 @@
 
 Contents:
 
-1 | Gathering pertinent information|
-2 | |
+1. Gathering pertinent information
+2. Concept Design
+3. Concept Selection
