@@ -24,37 +24,37 @@ Step 5: Condition testing:
 		If (tune == 1 && tempo = 0)
 
 
-			Play tune 1 in low tempo
+			Play tune 1 in low tempo (increased delay)
 
 
 		If (tune == 1 && tempo = 1)
 
 
-			Play tune 1 in mid tempo
+			Play tune 1 in mid tempo (mediocre delay)
 
 
 		If (tune == 1 && tempo = 2)
 
 
-			Play tune 1 in high tempo
+			Play tune 1 in high tempo (decreased delay)
 
 
 		If (tune == 2 && tempo = 0)
 
 
-			Play tune 1 in low tempo
+			Play tune 1 in low tempo (increased delay)
 
 
 		If (tune ==2 && tempo =1)
 
 
-			Play tune 1 in mid tempo
+			Play tune 1 in mid tempo (mediocre delay)
 
 
 		If (tune == 2 && tempo = 2)
 
 
-			Play tune 1 in high tempo
+			Play tune 1 in high tempo (decreased delay)
 
 
 Step 6: Return to step 1
