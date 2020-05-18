@@ -1,0 +1,7 @@
+## Home Page :
+## Tune Selection Page :
+## Bluetooth Device Selection :
+## User clicks Tune 1 : 
+## User can select the tempo(delay) for tune 1  : LOW MID HIGH or exit by clicking OFF
+## User clicks Tune 2 : 
+## User can select the tempo(delay) for tune 2  : LOW MID HIGH or exit by clicking OFF
