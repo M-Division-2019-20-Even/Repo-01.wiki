@@ -1,14 +1,44 @@
 * Interface Performance Specifications:
 
 ** Interface performance table:
+    |DRUM PLAYING SYSTEM| USER INDICATION SYSTEM|USER CONTROL SYSTEM|
+    | Matarial Interaction|No|No|
+    | Data Interaction|Yes|Yes|
+    | Spatial Interaction|No|No|
 
 
-[[https://user-images.githubusercontent.com/59868826/79684017-ce171a00-824b-11ea-8000-e797e90195e3.jpeg]]
+
+
+    | USER INDICATION SYSTEM|USER CONTROL SYSTEM|DRUM PLAYING SYSTEM|
+    | Matarial Interaction|No|No|
+    | Data Interaction|Yes|Yes|
+    | Spatial Interaction|Yes|No|
 
 
 
+    |USER CONTROL SYSTEM| USER INDICATION SYSTEM|DRUM PALYING SYSTEM|
+    | Matarial Interaction|No|No|
+    | Data Interaction|Yes|Yes|
+    | Spatial Interaction|Yes|No|
 
 ** Interface performance specification table:
+   
+    |DRUM PLAYING SYSTEM| USER INDICATION SYSTEM|USER CONTROL SYSTEM|
+    | Matarial Interaction|-|-|
+    | Data Interaction|(The tone being played is displayed)|(Bluetooth data for tone selection)|
+    | Spatial Interaction|-|-|
 
 
-[[https://user-images.githubusercontent.com/59868826/79684099-74631f80-824c-11ea-8072-ce3e131214a0.jpeg]]
+
+
+    | USER INDICATION SYSTEM|USER CONTROL SYSTEM|DRUM PLAYING SYSTEM|
+    | Matarial Interaction|No|No|
+    | Data Interaction|(The code of app gives indication tone)|(Data is not sent to the driver code)|
+    | Spatial Interaction|(The screen is shared by the app)|No|
+
+
+
+    |USER CONTROL SYSTEM| USER INDICATION SYSTEM|DRUM PLAYING SYSTEM|
+    | Matarial Interaction|No|No|
+    | Data Interaction|(The tune being played is displayed w.r.t this system )|(Data is sent to driver code)|
+    | Spatial Interaction|(The screen is shared by the app)|No|
