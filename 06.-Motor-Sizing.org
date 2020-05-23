@@ -12,7 +12,7 @@ T=mg*(D/2)
 T=(60/1000) kg * (1/2) cm
 
 
-T= 0.03  N m
+T= 0.03  kg cm
 
 
 Factor  of safety  : 1.5
